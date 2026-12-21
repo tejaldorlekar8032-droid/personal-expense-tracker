@@ -1,0 +1,1 @@
+One problem I faced was a KeyError while reading expense records from the CSV file. The issue occurred because the column headers were not matching the field names used in the Python code. I fixed it by correcting the CSV headers to date, category, description, and amount. After fixing it, the program displayed expense records correctly.
